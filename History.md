@@ -1,5 +1,6 @@
 # LUP
-LUP is a port system designed to "imitate" how BSD works to compile native Linux packages
+LUP is a port system designed taking ideas from BSD ports to compile native Linux packages.
+**This project is extremely modular and flexible written in shell script and other languages**
 # History
 **birth of the project**
 
